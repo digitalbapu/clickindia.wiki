@@ -1,0 +1,15 @@
+Welcome to the clickindia wiki!
+Clickindia is a top level project from Digital Bapu to clean INDIA with the help of data science. This begins with CLICK INDIA movement.
+
+We invite web developers, UX designers, SMEs, data scientists, and project/product managers to work with Digital Bapu in solving challenge to make India clean and the best country in the world.Ratings will be awarded to the top solutions, an API, data mashup, dashboard, application, etc. There is no minimum qualfication to participiate,anyone interested in solving the problem is welcome.
+
+We are calling citizen scientist who wants to transform INDIA clean and beautiful. The basic Idea is that citizens will take pictures using mobiles i.e. clicks and upload the data on the server.This data will be analyzed, presented to government agencies,civic administration and social institutions, NGO's,indiviudals to act upon.The picture data will give the latitude and longitude based information (Geodetails) and nature of the problem. Since the majority of data will be coming from clicks,this is termed as a 'CLICKINDIA' movement
+
+We welcome various idea's for this project for ex: capturing the clicks for industrial fumes, polluted water discharge,garbage heaps and cleaniness in all public places,streets,dumping grounds and health hazards due to medical waste.
+
+This movement will also reward social engineers to get mainstream and other help for their family members in terms of education,facilities and so on.
+
+So If you feel you are a true citizen, love challenges in the data science and have innovative idea's to make India no one join "Digital Bapu" for this and many more upcoming projects.Thank you
+
+
+
